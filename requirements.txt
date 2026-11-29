@@ -96,3 +96,6 @@ tzdata==2026.1
 urllib3==2.6.3
 xxhash==3.6.0
 yarl==1.23.0
+scikit-learn==1.7.2
+joblib==1.6.0
+webrtcvad-wheels==2.0.14.post1

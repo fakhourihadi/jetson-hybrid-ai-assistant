@@ -119,7 +119,7 @@ def main():
     speak("Blind assistant is ready. Speak your command.")
     while True:
         try:
-            command = listen_for_command(duration=5)
+            command = listen_for_command(duration=5, use_vad=True)
             if not command.strip():
                 continue
             if any(w in command.lower() for w in ["exit","quit","stop","goodbye"]):

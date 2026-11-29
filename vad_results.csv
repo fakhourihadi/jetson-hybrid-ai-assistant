@@ -1,0 +1,17 @@
+test,trial,method,reference,transcription,recording_time,transcription_time,total_time,audio_duration,whisper_called,wer
+short,1,fixed,Hello,Hello,5.025053295000362,4.687649896000039,9.740279657000428,5.0,True,0.0
+short,1,vad,Hello,Hello?,2.178944424999827,4.482107267999709,6.675403662999997,2.16,True,0.0
+medium,1,vad,What is the capital of Qatar,What is the capital of Qatar?,4.429302470000039,5.205160243000137,9.656850474999374,4.23,True,0.0
+medium,1,fixed,What is the capital of Qatar,What is the capital of Qatar?,5.022952765999435,5.190202380000301,10.240684206999504,5.0,True,0.0
+long,1,fixed,Can you explain the difference between supervised and unsupervised machine learning and give me an example of each,Can you explain the difference between supervised and unsupervised machine learning and give,5.0216871279999395,6.502107588000399,11.543671821999851,5.0,True,0.2777777777777778
+long,1,vad,Can you explain the difference between supervised and unsupervised machine learning and give me an example of each,Can you give me the difference between supervised and unsupervised machine learning and give me an example of each?,6.384523761999844,7.261734192999938,13.677417295999476,6.36,True,0.1111111111111111
+silence,1,vad,,,5.032364487999985,0.0,5.032389420000072,0.0,False,
+silence,1,fixed,,Thank you.,5.02660519300025,4.58163660900027,9.63307719400018,5.0,True,
+short,2,vad,Hello,Hello,1.9695704679998016,4.314024995000182,6.297794346999581,1.89,True,0.0
+short,2,fixed,Hello,Hello.,5.0225625000002765,4.480293192999852,9.528660842000136,5.0,True,0.0
+medium,2,fixed,What is the capital of Qatar,What is the capital of Qatar?,5.0222340240006815,5.170918882000478,10.213135416000114,5.0,True,0.0
+medium,2,vad,What is the capital of Qatar,What is the capital of Qatar?,2.929132942999786,5.248397633999957,8.193844030000037,2.73,True,0.0
+long,2,vad,Can you explain the difference between supervised and unsupervised machine learning and give me an example of each,Can you explain the difference between supervised and unsupervised machine learning and give me an example of each?,6.411180398000397,7.554350645000341,13.997179089999918,6.39,True,0.0
+long,2,fixed,Can you explain the difference between supervised and unsupervised machine learning and give me an example of each,Can you give me the example of the difference between unsupervised and unsupervised machine learning in the game?,5.0204005949999555,7.374942906999422,12.42097789500076,5.0,True,0.7222222222222222
+silence,2,fixed,,,5.0280312430004415,4.6867323120004585,9.739217809000365,5.0,True,
+silence,2,vad,,,5.027604375999545,0.0,5.027629115999844,0.0,False,
