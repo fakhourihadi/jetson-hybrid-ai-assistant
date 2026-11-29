@@ -1,0 +1,120 @@
+
+==================================================
+Logistic Regression
+==================================================
+
+Thresholds: 0.1 / 0.6
+Direct classifications: 25
+Gemma fallbacks: 71
+Coverage: 26.04%
+Direct accuracy: 72.00%
+False negatives: 0
+False positives: 7
+
+Thresholds: 0.2 / 0.6
+Direct classifications: 25
+Gemma fallbacks: 71
+Coverage: 26.04%
+Direct accuracy: 72.00%
+False negatives: 0
+False positives: 7
+
+Thresholds: 0.25 / 0.6
+Direct classifications: 26
+Gemma fallbacks: 70
+Coverage: 27.08%
+Direct accuracy: 69.23%
+False negatives: 1
+False positives: 7
+
+Thresholds: 0.3 / 0.6
+Direct classifications: 26
+Gemma fallbacks: 70
+Coverage: 27.08%
+Direct accuracy: 69.23%
+False negatives: 1
+False positives: 7
+
+Thresholds: 0.2 / 0.65
+Direct classifications: 17
+Gemma fallbacks: 79
+Coverage: 17.71%
+Direct accuracy: 70.59%
+False negatives: 0
+False positives: 5
+
+Thresholds: 0.25 / 0.65
+Direct classifications: 18
+Gemma fallbacks: 78
+Coverage: 18.75%
+Direct accuracy: 66.67%
+False negatives: 1
+False positives: 5
+
+Thresholds: 0.3 / 0.65
+Direct classifications: 18
+Gemma fallbacks: 78
+Coverage: 18.75%
+Direct accuracy: 66.67%
+False negatives: 1
+False positives: 5
+
+==================================================
+Naive Bayes
+==================================================
+
+Thresholds: 0.1 / 0.6
+Direct classifications: 44
+Gemma fallbacks: 52
+Coverage: 45.83%
+Direct accuracy: 72.73%
+False negatives: 0
+False positives: 12
+
+Thresholds: 0.2 / 0.6
+Direct classifications: 45
+Gemma fallbacks: 51
+Coverage: 46.88%
+Direct accuracy: 71.11%
+False negatives: 1
+False positives: 12
+
+Thresholds: 0.25 / 0.6
+Direct classifications: 46
+Gemma fallbacks: 50
+Coverage: 47.92%
+Direct accuracy: 71.74%
+False negatives: 1
+False positives: 12
+
+Thresholds: 0.3 / 0.6
+Direct classifications: 52
+Gemma fallbacks: 44
+Coverage: 54.17%
+Direct accuracy: 75.00%
+False negatives: 1
+False positives: 12
+
+Thresholds: 0.2 / 0.65
+Direct classifications: 37
+Gemma fallbacks: 59
+Coverage: 38.54%
+Direct accuracy: 75.68%
+False negatives: 1
+False positives: 8
+
+Thresholds: 0.25 / 0.65
+Direct classifications: 38
+Gemma fallbacks: 58
+Coverage: 39.58%
+Direct accuracy: 76.32%
+False negatives: 1
+False positives: 8
+
+Thresholds: 0.3 / 0.65
+Direct classifications: 44
+Gemma fallbacks: 52
+Coverage: 45.83%
+Direct accuracy: 79.55%
+False negatives: 1
+False positives: 8

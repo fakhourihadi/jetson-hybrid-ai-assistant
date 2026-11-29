@@ -13,15 +13,15 @@ SAMPLE_RATE_WHISPER = 16000
 def find_mic():
     devices = sd.query_devices()
     for i, d in enumerate(devices):
-        if 'AB13X' in d['name'] and d['max_input_channels'] > 0:
+        if 'HyperX' in d['name'] and d['max_input_channels'] > 0:
             rate = int(d['default_samplerate'])
             print(f"[LISTEN] Found mic: Device {i} — {d['name']} at {rate}Hz")
             return i, rate
-    print("[LISTEN] AB13X not found, using default")
+    print("[LISTEN] HyperX not found, using default")
     return None, 16000
 
 print("[LISTEN] Loading Whisper small on CPU...")
-_model = whisper.load_model("small")
+_model = whisper.load_model("small", device="cpu")
 MIC_DEVICE, SAMPLE_RATE_DEVICE = find_mic()
 print(f"[LISTEN] Whisper ready | Device {MIC_DEVICE} at {SAMPLE_RATE_DEVICE}Hz")
 

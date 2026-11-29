@@ -30,3 +30,17 @@ models/
 # Eval results
 textvqa_results.json
 eval_results.json
+
+# Audio recordings
+demo_audio/
+
+# Experimental logs
+intent_classifier/*log*.txt
+
+# Local test scripts
+test_gemma4.py
+
+# Credentials and local configuration
+.env.*
+*.pem
+*.key

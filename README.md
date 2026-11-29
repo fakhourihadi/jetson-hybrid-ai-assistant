@@ -95,3 +95,72 @@ python3 main.py
 
 ## Course
 EECE490 — American University of Beirut, 2026
+
+---
+
+## EECE 490 - Hybrid Intent Classification Extension
+
+### Project Team
+- Hadi Fakhouri
+- Malek El Wattar
+- Elie Chakhtoura
+
+EECE 490 - American University of Beirut, 2026
+
+### Original Project
+This project extends the existing blind assistant:
+https://github.com/hac25-aub/blind-assistant-jetson
+
+### Objective
+Reduce intent classification latency and unnecessary
+Gemma inference calls on the NVIDIA Jetson Orin Nano.
+
+### Implementation
+- Custom dataset of 96 labeled training questions.
+- Separate test dataset of 32 questions.
+- TF-IDF feature extraction using unigrams and bigrams.
+- Comparison of Logistic Regression, Multinomial
+  Naive Bayes and Decision Trees.
+- Stratified Group 4-fold cross-validation.
+- Hybrid intent classification using Multinomial
+  Naive Bayes with Gemma fallback.
+- Asymmetric probability thresholds of 0.10 and 0.60.
+
+### Experimental Results
+
+| Metric | Baseline | Hybrid |
+|--------|----------|--------|
+| Classification accuracy | 96.88% | 93.75% |
+| Recall | 93.75% | 93.75% |
+| Classification latency | 1.124 s | 0.707 s |
+| System processing time | 28.34 s | 26.07 s |
+
+- Classification latency reduction: 37.12%.
+- Gemma classification call reduction: 37.5%.
+- System processing time reduction: 8.03%.
+- Average direct classifier latency: 2.92 ms.
+
+System processing measurements exclude microphone
+recording and Whisper transcription.
+
+### Running the Hybrid Assistant
+
+Activate the configured Python environment and run:
+
+    python3 main_hybrid.py
+
+### Running the Baseline
+
+    python3 main.py
+
+### Limitations
+The dataset is small and was constructed with AI
+assistance. Further real-user evaluation is required.
+This system is a research prototype and is not
+intended for safety-critical navigation.
+
+### Future Work
+- Voice Activity Detection (VAD).
+- Larger and more diverse datasets.
+- Probability calibration.
+- Further latency and energy consumption evaluation.

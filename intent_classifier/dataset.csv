@@ -1,0 +1,98 @@
+question,label,group
+What am I holding in my hand?,1,object
+Can you identify this object?,1,object
+What is this thing?,1,object
+Tell me what I am holding.,1,object
+What color is my shirt?,1,color
+What color is this bottle?,1,color
+Is my jacket blue or black?,1,color
+Describe the colors in front of me.,1,color
+Read this document.,1,reading
+What does this sign say?,1,reading
+Can you read this label?,1,reading
+Tell me what is written on this paper.,1,reading
+What is in front of me?,1,scene
+Describe my surroundings.,1,scene
+What does this room look like?,1,scene
+Can you describe what you see?,1,scene
+Is there a chair near me?,1,location
+Where is the door in this room?,1,location
+Can you see my keys?,1,location
+Is there anything on the table?,1,location
+How many people are in front of me?,1,counting
+How many bottles are on the table?,1,counting
+Count the objects you can see.,1,counting
+Are there two chairs in this room?,1,counting
+What is this person wearing?,1,clothing
+Do my socks match?,1,clothing
+Describe my outfit.,1,clothing
+Am I wearing a white shirt?,1,clothing
+Is this glass empty?,1,condition
+Is the door open or closed?,1,condition
+Does this fruit look damaged?,1,condition
+Is this light switched on?,1,condition
+What is the capital of Lebanon?,0,geography
+Where is Canada located?,0,geography
+What is the largest ocean?,0,geography
+Tell me about Beirut.,0,geography
+Why is the sky blue?,0,science
+How does electricity work?,0,science
+What causes earthquakes?,0,science
+Explain how cameras capture images.,0,science
+How do I make coffee?,0,cooking
+How do I cook rice?,0,cooking
+What ingredients are needed for pancakes?,0,cooking
+Explain how to boil an egg.,0,cooking
+What is machine learning?,0,technology
+Explain artificial intelligence.,0,technology
+How does a decision tree work?,0,technology
+What is a neural network?,0,technology
+What is diabetes?,0,health
+Why is sleep important?,0,health
+What are the benefits of exercise?,0,health
+What is the function of the heart?,0,health
+Tell me a joke.,0,conversation
+How are you today?,0,conversation
+Tell me an interesting fact.,0,conversation
+Tell me a short story.,0,conversation
+What color is a typical banana?,0,general_color
+What colors are in the Lebanese flag?,0,general_color
+What color is usually associated with danger?,0,general_color
+Why do leaves change color?,0,general_color
+How many days are in a week?,0,general_count
+How many planets are in the solar system?,0,general_count
+What is the definition of a chair?,0,general_count
+How many legs does a typical dog have?,0,general_count
+What brand is this laptop?,1,object
+Identify the item on my desk.,1,object
+Does my tie match my shirt?,1,clothing
+What type of shoes am I wearing?,1,clothing
+Can you tell me the color of this cup?,1,color
+Is my backpack red?,1,color
+Read the writing on this box.,1,reading
+What is the price printed on this tag?,1,reading
+Tell me what is around me.,1,scene
+Describe the area ahead of me.,1,scene
+Can you locate my phone on the desk?,1,location
+Is there a window beside me?,1,location
+How many fingers am I showing?,1,counting
+Count the cups in front of me.,1,counting
+Does this apple look rotten?,1,condition
+Is my computer screen turned on?,1,condition
+What are the main components of a computer?,0,technology
+What is the difference between RAM and storage?,0,technology
+How should I choose formal clothing?,0,conversation
+Tell me how to tie a tie.,0,conversation
+What color is pure gold?,0,general_color
+Why does the ocean appear blue?,0,general_color
+How can I improve my reading skills?,0,conversation
+What does the word expensive mean?,0,conversation
+Describe the history of ancient Egypt.,0,geography
+What is the population of France?,0,geography
+How does GPS determine location?,0,technology
+Where is the heart located in the human body?,0,health
+How many bones are in the human body?,0,general_count
+How many seconds are in a minute?,0,general_count
+Why do apples turn brown?,0,science
+How does a computer monitor work?,0,technology
+

@@ -1,0 +1,17 @@
+trial,question,system,latency
+1,What object am I holding?,Baseline,22.313319331999992
+1,What object am I holding?,Hybrid,18.97439632299995
+1,What is the capital of Lebanon?,Hybrid,25.51969357400003
+1,What is the capital of Lebanon?,Baseline,24.907071051000003
+1,What color is my shirt?,Baseline,21.133485459999974
+1,What color is my shirt?,Hybrid,23.119338884000058
+1,Explain machine learning.,Hybrid,34.02925808700002
+1,Explain machine learning.,Baseline,37.547481712000035
+2,What object am I holding?,Hybrid,20.021146417999944
+2,What object am I holding?,Baseline,26.888257737999993
+2,What is the capital of Lebanon?,Baseline,28.30448795299992
+2,What is the capital of Lebanon?,Hybrid,26.69120268000006
+2,What color is my shirt?,Hybrid,19.286771606000002
+2,What color is my shirt?,Baseline,22.82805385200004
+2,Explain machine learning.,Baseline,42.79972249799994
+2,Explain machine learning.,Hybrid,40.87990657699993
